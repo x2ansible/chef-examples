@@ -38,8 +38,8 @@ execute 'ufw_enable' do
 end
 
 fetch_token 'get auth token' do
-  auth_url 'https://dummyjson.com/docs/auth'
-  client_id 'nginx-multisite'
+  username 'emilys'
+  password 'emilyspass'
 end
 
 parsed_token = fetch_and_parse_token('https://dummyjson.com/docs/auth')
